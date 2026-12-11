@@ -49,9 +49,6 @@ modules:
         tag: release-2.3.2.2
         commit: f0c445bfb4bd231484d9f89957cbb87097735b20
         dest: main
-        # x-checker-data:
-        #   type: git
-        #   tag-pattern: ^release-[0-9.]+$
       - generated-sources.json
       # Wrapper to launch the app
       - type: script
