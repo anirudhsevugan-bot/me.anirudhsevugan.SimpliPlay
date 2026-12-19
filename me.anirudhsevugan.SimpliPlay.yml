@@ -47,8 +47,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/A-Star100/simpliplay-desktop
-        tag: release-2.3.4.0
-        commit: 5c116f976bedad9fe4b4edc923bb40f2c862de21
+        tag: release-2.3.5.0
+        commit: 395d86375dae46dfe58db7953008f88315725159
         dest: main
       - generated-sources.json
       # Wrapper to launch the app
@@ -57,6 +57,3 @@ modules:
         dest-filename: run.sh
         commands:
           - zypak-wrapper.sh /app/main/SimpliPlay "$@"
-      # fix metainfo for v2.3.4
-      - type: patch
-        path: update-metainfo.patch
