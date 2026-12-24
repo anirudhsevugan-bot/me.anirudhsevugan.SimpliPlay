@@ -56,4 +56,4 @@ modules:
         dest: main/simpliplay
         dest-filename: run.sh
         commands:
-          - zypak-wrapper.sh /app/main/SimpliPlay "$@"
+          - zypak-wrapper.sh /app/main/simpliplay "$@"
